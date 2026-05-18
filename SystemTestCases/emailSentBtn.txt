@@ -1,0 +1,13 @@
+TC_003
+Scenarios:open demowebshop app search for jwellery select black and white diamond heart click on email a friend fill all the required field click on send mail check whether email is sent
+required data:url-hhtps://demowebshop.tricentis.com
+              jwellery- black and white diamond heart
+              email-Usr b emailid
+Steps:
+1.launch browser(chrome)
+2.navigate to demowebshop
+3.search for jwellary
+4.select black and white diamond heart
+5.click on email
+6.send a mail
+7.verify email is sent

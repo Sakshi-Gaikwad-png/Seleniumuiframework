@@ -1,0 +1,14 @@
+TC_004
+Scenarios:open demowebshop app  search for computers select accessoris go to accessoris select TCP coaching day click on add to cart go to shopping cart remove recently added item check whether item is remove to cart 
+required data:url-hhtps://demowebshop.tricentis.com
+              accessoris-  TCP coaching day 
+             
+Steps:
+1.1.launch browser(chrome)
+2.navigate to demowebshop
+3.search for computers
+4.select accessoris
+5.select TCP coaching day
+6.click on add to cart
+7.remove recently added item
+8.verify item is removed

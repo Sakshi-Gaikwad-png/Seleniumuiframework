@@ -1,0 +1,14 @@
+TC_002
+Scenarios:open demowebshop app search for books select computing and internet book click on add to cart go to shopping cart check whether item is added to cart
+required data:url-hhtps://demowebshop.tricentis.com
+              email-nikita11@gmial.com
+              password-nikita@123
+              book-computing and internet book
+Steps:
+1.launch browser(chrome)
+2.navigate to demowebshop
+3.serach for books
+4.select computing and internet book
+5.click on add to cart
+6.go to shopping cart
+7.verify item is added to cart

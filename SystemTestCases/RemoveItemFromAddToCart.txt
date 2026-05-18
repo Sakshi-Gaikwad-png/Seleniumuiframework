@@ -1,0 +1,15 @@
+TC_006
+Scenarios:.Open Demo Web Shop app Search for "Books" Select any book Click on "Add to Cart" Go to Shopping Cart Click on Remove checkbox Click on Update Cart Verify product is removed from cart
+
+required data:url-hhtps://demowebshop.tricentis.com
+                  book
+             
+Steps:
+1.1.launch browser(chrome)
+2.navigate to demowebshop
+3.serach for books
+4.Click on "Add to Cart"
+5.Go to Shopping Cart
+6.Remove checkbox
+7.Click on Update Cart
+8.Verify product is removed from cart
